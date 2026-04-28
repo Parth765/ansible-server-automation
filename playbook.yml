@@ -1,0 +1,7 @@
+---
+- name: Configure Linux web server with Nginx
+  hosts: web
+  become: yes
+
+  roles:
+    - webserver
